@@ -94,3 +94,85 @@ body {
     font-size: 80px;
     color: rgba(255, 0, 0, 0.634);
 }
+
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        max-width: 600px;
+        padding: 20px;
+    }
+    .clock1 {
+        font-size: 100px;
+    }
+    #hrs, #mins {
+        font-size: 100px;
+    }
+    #colon {
+        font-size: 80px;
+    }
+    .clock2 {
+        gap: 15px;
+        font-size: 25px;
+    }
+    #year, #day, #am-pm, #sec {
+        font-size: 25px;
+    }
+    .date span {
+        font-size: 25px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .container {
+        width: 92%;
+        padding: 15px;
+    }
+    .clock1 {
+        width: 100%;
+        font-size: 55px;
+    }
+    #hrs, #mins {
+        font-size: 55px;
+    }
+    #colon {
+        font-size: 45px;
+    }
+    #colon pre {
+        margin: 0;
+    }
+    .clock2 {
+        width: 100%;
+        gap: 8px;
+        font-size: 16px;
+        flex-wrap: wrap;
+    }
+    .date {
+        font-size: 16px;
+    }
+    .date span {
+        font-size: 16px;
+    }
+    #year, #day, #am-pm, #sec {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 360px) {
+    .container {
+        width: 95%;
+        padding: 10px;
+    }
+    #hrs, #mins {
+        font-size: 42px;
+    }
+    #colon {
+        font-size: 35px;
+    }
+    .clock2 {
+        gap: 5px;
+    }
+    .date span, #year, #day, #am-pm, #sec {
+        font-size: 14px;
+    }
+}
